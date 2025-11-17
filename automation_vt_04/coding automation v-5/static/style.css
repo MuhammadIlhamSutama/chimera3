@@ -1,0 +1,1061 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+/* Warna tema gelap */
+:root {
+    --bg-color: #121212; --surface-color: #1e1e1e; --primary-color: #bb86fc;
+    --secondary-color: #03dac6; --text-color: #e0e0e0; --text-muted: #888;
+    --border-color: #2c2c2c;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    margin: 0;
+
+    display: flex;
+
+}
+
+.container {
+    width: 100%;
+
+    flex-grow: 1; 
+    padding: 70px;
+    box-sizing: border-box;
+}
+
+.sidebar-header {
+    padding: 20px 16px; 
+    margin-bottom: 10px; 
+}
+
+
+.sidebar-header h2 {
+    border-bottom: none;
+    margin: 0;
+}
+
+.sidebar-header p {
+    margin: 5px 0 0 0;
+    color: var(--text-muted); 
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+.nav-links li {
+    margin-bottom: 8px;
+    margin-left: 8px; 
+}
+
+.nav-links a {
+   
+    display: flex;
+    align-items: center; 
+    
+ 
+    text-decoration: none;
+    color: var(--text-color); 
+    font-size: 16px;
+    font-weight: 500;
+    
+   
+    padding: 12px 16px; 
+    border-radius: 10px; 
+    
+    
+    transition: background-color 0.2s ease-in-out;
+}
+
+.nav-links iconify-icon {
+    font-size: 24px;     
+    margin-right: 16px; 
+}
+
+
+.nav-links a.active {
+    background-color: #4a4a4a; 
+    color: #ffffff; 
+}
+
+
+.nav-links a:not(.active):hover {
+    background-color: #3a3a3a; 
+}
+
+.chimera-logo {
+    padding: 20px 10px 30px 10px; 
+    text-align: center;
+}
+
+.chimera-logo-img {
+    max-width: 80%; 
+    height: auto;
+    opacity: 0.6; 
+    transition: opacity 0.2s;
+}
+
+.chimera-logo-img:hover {
+    opacity: 1; 
+}
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.text-gradient-rgb {
+  
+    background: linear-gradient(to right, 
+    
+        #00FF00,
+        #1a1a1a, 
+        #740000, 
+        #1a1a1a
+       
+    );
+    
+   
+    background-size: 200% auto;
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    /* 4. Terapkan animasi yang akan kita buat di bawah */
+    animation: rgb-animation 20s ease infinite;
+
+    /* Styling tambahan agar terlihat bagus */
+    font-size: 1.1em;
+    margin-bottom: 0;
+}
+
+.text-gradient-rgb2 {
+    /* 1. Buat gradien pelangi yang warna-warni */
+    background: linear-gradient(to right, 
+        #FFBFE1, 
+        #FF7F00, 
+        #FFFF00, 
+        #00FF00,
+        #1a1a1a, 
+        #0000FF, 
+        #4B0082 
+    );
+    
+    /* 2. Jadikan ukuran background 2x lebih lebar dari teksnya */
+    background-size: 200% auto;
+
+    /* 3. Terapkan background hanya pada teks (ini yang terpenting) */
+    color: transparent; /* Sembunyikan warna teks asli */
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    /* 4. Terapkan animasi yang akan kita buat di bawah */
+    animation: rgb-animation 20s ease infinite;
+
+    /* Styling tambahan agar terlihat bagus */
+    font-size: 2em;
+    margin-bottom: 0;
+}
+
+
+
+.feature-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem; margin-bottom: 1rem;
+}
+.card {
+    background-color: var(--surface-color); padding: 1.5rem; border-radius: 8px;
+    border: 1px solid var(--border-color);
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; cursor: pointer;
+}
+.card:hover, .card.active {
+    transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    border-color: var(--primary-color);
+}
+.card .icon { font-size: 2rem; color: var(--primary-color); margin-bottom: 0.8rem; }
+.card h2 { margin: 0 0 0.5rem 0; }
+.card .description { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.8rem; }
+.card a { color: var(--secondary-color); text-decoration: none; font-weight: bold; }
+
+/* 5. Definisikan animasi pergerakan background */
+@keyframes rgb-animation {
+    0%   { background-position: 0% 50%; }      /* Mulai dari paling kiri */
+    50%  { background-position: 100% 50%; }     /* Pindah ke paling kanan */
+    100% { background-position: 0% 50%; }      /* Kembali ke paling kiri */
+}
+.text-gradient2 {
+    background: linear-gradient(90deg, #2bff00, #41043f);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0;
+}
+
+header p {
+    font-size: 1.1em;
+    color: #a0a0a0;
+}
+
+.header2 {
+    color : #BB86FC;
+    font-style: bold;
+    border-bottom: #252525;
+}
+
+.search-container {
+  position: relative; 
+  display: flex; 
+  flex-grow: 2;
+}
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.search-icon {
+  position: absolute;   /* Kunci agar ikon "melayang" */
+  left: 12px;           /* Jarak ikon dari sisi kiri kotak */
+  top: 50%;             /* Posisikan di tengah secara vertikal */
+  transform: translateY(-50%);
+  
+  font-size: 18px;      /* Ukuran ikon */
+  color: #888;         /* Warna ikon */
+}
+
+.search-bar {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    background-color: #2c2c2c;
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: #0aad04;
+    box-sizing: border-box;
+}
+
+.search-bar:focus {
+    outline: none;
+    border-color: #5f9ea0;
+}
+
+.search-section {
+  display: flex;
+  gap: 10px;
+}
+
+.search-container .search-bar {
+  padding-left: 40px; 
+}
+
+#filename-input {
+    flex-grow: 1; 
+    width: auto;  
+}
+
+h2 {
+    border-bottom: solid #444;  
+}
+
+.result-section {
+    position: relative;
+}
+
+.result-box {
+    background-color: #252525;
+    border: 1px solid #444;
+    border-radius: 5px;
+    padding: 20px;
+    min-height: 200px;
+    position: relative;
+}
+
+pre#result-content {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    color: #dcdcdc;
+}
+
+.copy-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #3a3a3a;
+    color: #e0e0e0;
+    border: 1px solid #555;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.copy-btn:hover {
+    background-color: #4f4f4f;
+}
+
+/* --- Template Controls Styling --- */
+.template-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+}
+
+.template-btn {
+     /* Gunakan flexbox untuk mensejajarkan teks dan ikon */
+    display: inline-flex;
+    align-items: center;
+    gap: 10px; /* Jarak antara teks dan ikon */
+    position: relative;
+
+    /* Styling dasar (sesuaikan dengan desain Anda) */
+    background-color: #444;
+    height: 36px;
+    color: #f0f0f0;
+    border: none;
+    border-radius: 50px; /* Membuat bentuk pil */
+    padding: 6px 15px; /* Padding default */
+    font-family: sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.template-btn::before {
+   content: '';
+    background: linear-gradient(45deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #7a00ff, #ff00c8, #ff0000);
+    position: absolute;
+    top: -2px;
+    left:-2px;
+    background-size: 400%;
+    z-index: -1;
+    filter: blur(5px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowing 20s linear infinite;
+    opacity: 0;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+}
+
+
+
+.template-btn.active:after {
+    background: transparent;
+}
+.template-btn.active {
+    background: #333;
+    color: white;
+}
+
+.template-btn:hover::before,
+.template-btn.active::before {
+    opacity: 1;
+}
+
+.template-btn:after {
+    z-index: -1;
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #444;
+    left: 0;
+    top: 0;
+    border-radius: 50px;
+}
+
+@keyframes glowing {
+    0% { background-position: 0 0; }
+    50% { background-position: 400% 0; }
+    100% { background-position: 0 0; }
+}
+
+/* --- Dialog/Modal Styling --- */
+.dialog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.dialog-box {
+    background-color: #2c2c2c;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 600px;
+    border: 1px solid #444;
+}
+
+#add-template-box h3 {
+    margin-top: 0;
+     background: linear-gradient(90deg, #2be2c0, #044121);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #e0e0e0;
+}
+
+.template-instructions {
+    font-size: 14px;
+    color: #b0b0b0;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.template-instructions code {
+    background-color: #444;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#add-template-box input[type="text"],
+#add-template-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #1e1e1e;
+    border: 1px solid #555;
+    color: #e0e0e0;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+#add-template-box textarea {
+    min-height: 200px;
+    resize: vertical;
+}
+
+.dialog-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.dialog-buttons button, #dialog-close-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.dialog-buttons #save-template-btn, #dialog-close-btn {
+    background-color: #5f9ea0;
+    color: white;
+}
+
+.dialog-buttons .cancel-btn {
+    background-color: #555;
+    color: #e0e0e0;
+}
+
+
+/* Wadah untuk menampung tombol template dan tombol hapus */
+.template-btn-container  {
+    position: relative;
+    display: inline-flex; /* Membuat wadah pas dengan isinya */
+    align-items: center;
+}
+
+/* Sedikit penyesuaian pada tombol template agar ada ruang untuk tombol hapus */
+.template-btn-container .template-btn {
+    padding-right: 30px; /* Beri ruang di kanan */
+    height: 36px;
+}
+
+/* Styling untuk tombol 'X' (hapus) */
+.delete-template-btn {
+    position: absolute;
+    top: 50%;
+    right: 5px; /* Posisikan di dalam padding kanan tombol utama */
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    color: #a0a0a0;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 2px 8px;
+    border-radius: 50%;
+    line-height: 1;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.template-btn-container .add-template-btn {
+    background-color: #333;
+    /* Atur padding agar pas dengan ikon SVG yang berukuran 28px */
+    /* Padding: Atas-Bawah, Kanan (sedikit), Kiri (lebih banyak untuk teks) */
+    padding: 6px 6px 6px 6px;
+}
+
+
+/* =========================================== */
+/* === KODE CSS CARD (VERSI 2x2 MOBILE) === */
+/* =========================================== */
+
+#cti-card-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 16px;       
+    justify-content: center; /* Tetap 'center' agar rapi */
+    margin-bottom: 24px; 
+    padding: 0 5px; 
+}
+
+.cti-card {
+    background-color: #2a2a2e; 
+    border-radius: 20px;       
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    align-items: center;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border: 1px solid #3a3a3e;
+    
+    /* --- PERUBAHAN UTAMA --- */
+    
+    /* UBAH: Ukuran card dikecilkan */
+    padding: 15px;
+    height: 180px; 
+    
+    /* UBAH: Basis dikecilkan agar muat 2x2 di mobile */
+    /* (150px + 16px gap + 150px = 316px total) */
+    flex-basis: 150px; 
+    flex-grow: 1;      
+    
+    /* UBAH: Max-width disesuaikan dengan basis baru */
+    max-width: 180px; 
+    
+    /* --- AKHIR PERUBAHAN --- */
+}
+
+.cti-logo {
+    display: flex;
+    align-items: center;
+    gap: 6px; /* UBAH: Dikecilkan */
+    font-size: 12px; /* UBAH: Dikecilkan */
+    font-weight: 600;
+    color: #a0a0a0; 
+}
+
+.cti-logo-img {
+    height: 14px; /* UBAH: Dikecilkan */
+    opacity: 0.7;
+}
+
+/* --- Variasi Konten Card --- */
+
+.card-content-simple {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    text-align: center;
+    overflow: hidden; 
+}
+
+/* Untuk Card "Malicious" (CTX) */
+.card-icon {
+    width: 50px; /* UBAH: Dikecilkan */
+    height: 50px; /* UBAH: Dikecilkan */
+    margin-bottom: 10px;
+    /* Filter tetap sama */
+    filter: invert(30%) sepia(100%) saturate(5000%) hue-rotate(345deg) brightness(1.1);
+}
+.card-text-status.malicious {
+    color: #ff4d4d; 
+    font-size: 1.2em; /* UBAH: Dikecilkan */
+    font-weight: bold;
+}
+
+/* Untuk Card "High Risk" (IBM) */
+.card-text-risk {
+    font-size: 2.0em; /* UBAH: Dikecilkan */
+    font-weight: bold;
+    line-height: 1.1;
+    color: #a0a0a0; 
+}
+.card-text-risk.high { color: #ff4d4d; } 
+.card-text-risk.medium { color: #f0ad4e; } 
+.card-text-risk.low { color: #5cb85c; } 
+
+.card-text-label {
+    font-size: 0.9em; /* UBAH: Dikecilkan */
+    color: #a0a0a0;
+}
+
+/* Untuk Card "Pulses" (LevelBlue / OTX) */
+.pulse-circle {
+    width: 90px; /* UBAH: Dikecilkan */
+    height: 90px; /* UBAH: Dikecilkan */
+    border-width: 4px; /* UBAH: Dikecilkan */
+    border-style: solid;
+    border-color: #007bff; 
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.pulse-text {
+    font-size: 2.0em; /* UBAH: Dikecilkan */
+    font-weight: bold;
+    color: #fff;
+    line-height: 1.1;
+}
+.pulse-label {
+    font-size: 0.9em; /* UBAH: Dikecilkan */
+    color: #a0a0a0;
+}
+
+
+/* --- CSS Untuk Lingkaran Progress (VirusTotal) --- */
+.progress-circle {
+    width: 90px; /* UBAH: Dikecilkan */
+    height: 90px; /* UBAH: Dikecilkan */
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(closest-side, #2a2a2e 79%, transparent 80% 100%),
+                conic-gradient(#007bff var(--progress-percent, 0%), #444 0);
+    animation: progress-spin 1s ease-out;
+}
+
+.progress-text {
+    font-size: 1.7em; /* UBAH: Dikecilkan */
+    font-weight: bold;
+    color: #fff;
+}
+.progress-total {
+    font-size: 0.6em;
+    color: #a0a0a0;
+    font-weight: normal;
+}
+
+@keyframes progress-spin {
+  from { --progress-percent: 0%; }
+}
+
+.card-icon.default {
+    filter: invert(50%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(1.0);
+    opacity: 0.5;
+}
+.card-icon.malicious {
+    filter: invert(30%) sepia(100%) saturate(5000%) hue-rotate(345deg) brightness(1.1);
+    opacity: 1;
+}
+.card-icon.benign {
+    filter: invert(60%) sepia(50%) saturate(1000%) hue-rotate(80deg) brightness(1.0);
+    opacity: 0.8;
+}
+.card-text-status.malicious {
+    color: #ff4d4d; 
+}
+.card-text-status.benign {
+    color: #5cb85c; 
+}
+.card-text-risk.n\/a {
+    color: #a0a0a0;
+}
+
+/* Tambahkan ini ke static/style.css */
+
+.cti-card.card-disabled {
+    opacity: 0.35;
+    background-color: #3a3a3a; /* Sedikit lebih gelap */
+    /* Opsional: Tanda "X" atau "Disabled" */
+    position: relative;
+}
+
+/* Opsional: Menambahkan teks "DISABLED" di atas kartu */
+.cti-card.card-disabled::before {
+    content: 'DISABLED';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+/* =========================================== */
+/* === MEDIA QUERIES UNTUK RESPONSIVE === */
+/* =========================================== */
+
+/* --- 1. Breakpoint Tablet (Layar <= 992px) --- */
+/* (Mengecilkan kartu sedikit) */
+@media (max-width: 992px) {
+    .cti-card {
+        padding: 12px;
+        height: 160px; 
+        flex-basis: 140px; 
+        max-width: 160px; 
+    }
+
+    .cti-logo {
+        font-size: 11px;
+    }
+
+    .card-icon {
+        width: 45px; 
+        height: 45px; 
+        margin-bottom: 8px;
+    }
+
+    .card-text-status {
+        font-size: 1.1em;
+    }
+
+    .card-text-risk {
+        font-size: 1.8em; 
+    }
+
+    .card-text-label {
+        font-size: 0.85em; 
+    }
+
+    .pulse-circle,
+    .progress-circle {
+        width: 80px; 
+        height: 80px; 
+    }
+
+    .pulse-text {
+        font-size: 1.8em; 
+    }
+    
+    .progress-text {
+        font-size: 1.5em; 
+    }
+    
+    .pulse-label {
+        font-size: 0.85em;
+    }
+}
+
+
+/* --- 2. Breakpoint Mobile (Layar <= 768px) --- */
+/* (Mengecilkan kartu & padding kontainer) */
+@media (max-width: 768px) {
+    
+    /* PENTING: Kecilkan padding utama agar ada ruang */
+    .container {
+        padding: 24px; 
+    }
+
+    .cti-card {
+        padding: 10px;
+        height: 150px; 
+        flex-basis: 120px; /* Basis lebih kecil agar 2 muat */
+        max-width: 140px; 
+    }
+    
+    .cti-logo {
+        gap: 5px;
+        font-size: 10px;
+    }
+    .cti-logo-img {
+        height: 12px;
+    }
+
+    .card-icon {
+        width: 40px; 
+        height: 40px; 
+    }
+    
+    .card-text-status {
+        font-size: 1.0em;
+    }
+
+    .card-text-risk {
+        font-size: 1.6em; 
+    }
+
+    .pulse-circle,
+    .progress-circle {
+        width: 70px; 
+        height: 70px; 
+    }
+
+    .pulse-text {
+        font-size: 1.6em; 
+    }
+    
+    .progress-text {
+        font-size: 1.4em; 
+    }
+}
+
+/* CSS KHUSUS UNTUK TABEL BULK SEARCH */
+.excel-wrapper {
+    margin-top: 30px;
+    background-color: #252526; 
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    border-top: 4px solid #8a2be2; 
+}
+
+.excel-header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #333333;
+    border-bottom: 1px solid #444;
+}
+
+.excel-title {
+    font-size: 0.9rem;
+    color: #888;
+    font-weight: 500;
+}
+
+.scan-btn {
+    background: #8a2be2; /* Ungu */
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s;
+}
+.scan-btn:hover {
+    background: #7b1fa2;
+}
+.scan-btn:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+/* CSS untuk scrolling tabel & sticky header */
+.table-container {
+    overflow-x: auto;
+    /* BATASAN TINGGI: Batasi tinggi tabel dan tambahkan scroll vertikal */
+    max-height: 60vh; /* 60% dari tinggi layar, bisa diubah ke 500px, dll. */
+    overflow-y: auto;
+    position: relative; /* Diperlukan untuk sticky header */
+}
+
+.cti-excel-table thead th {
+    position: -webkit-sticky; /* Untuk Safari */
+    position: sticky;
+    z-index: 1;
+}
+
+.cti-excel-table thead .excel-letters th {
+    top: 0; /* Baris header 'A, B, C' menempel di paling atas */
+    background-color: #333; 
+}
+
+.cti-excel-table thead .excel-labels th {
+    top: 37px; /* Baris header 'Indicator...' menempel di bawah baris A,B,C (sesuaikan 37px jika perlu) */
+    background-color: #2d2d2d;
+}
+
+/* Pojok kiri atas harus di atas segalanya */
+.cti-excel-table thead .row-idx-header {
+    z-index: 2;
+}
+
+/* Icon loading berputar */
+.scan-btn .loader {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    display: none; /* Sembunyi by default */
+}
+.scan-btn.loading .loader {
+    display: block;
+}
+.scan-btn.loading iconify-icon {
+    display: none;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.cti-excel-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #d4d4d4;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 14px;
+}
+
+.cti-excel-table th {
+    background-color: #2d2d2d;
+    border: 1px solid #3e3e3e;
+    padding: 8px;
+    font-weight: normal;
+    color: #999;
+}
+
+.excel-letters th {
+    text-align: center;
+    font-size: 12px;
+    background-color: #333;
+}
+
+.excel-labels th {
+    text-align: center;
+    font-weight: bold;
+    color: #eee;
+    border-bottom: 2px solid #555;
+}
+.excel-labels th:first-child {
+    text-align: left;
+    padding-left: 15px;
+}
+
+.row-idx-header, .row-idx {
+    width: 40px;
+    text-align: center !important;
+    background-color: #333;
+    color: #777;
+    font-size: 12px;
+    user-select: none;
+}
+
+.cti-excel-table td {
+    border: 1px solid #3e3e3e;
+    padding: 0; 
+    height: 35px;
+    vertical-align: middle;
+}
+
+.input-cell {
+    background-color: #1e1e1e;
+}
+
+.ioc-input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 0 10px;
+    font-family: inherit;
+    outline: none;
+}
+.ioc-input:focus {
+    background-color: #2a2a2a; 
+    box-shadow: inset 0 0 0 1px #8a2be2;
+}
+
+.result-cell {
+    padding: 0 10px;
+    color: #aaa;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Styling untuk hasil */
+.result-cell.malicious {
+    color: #ff6b6b;
+    font-weight: bold;
+}
+.result-cell.suspicious {
+    color: #ffa500;
+    font-weight: bold;
+}
+.result-cell.clean {
+    color: #2ecc71;
+}
+.result-cell.error {
+    color: #888;
+    font-style: italic;
+}
+/* --- Action Buttons Container --- */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* --- Clear Button Style --- */
+.clear-btn {
+    background-color: #dc3545; /* Warna Merah */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: background 0.3s;
+}
+
+.clear-btn:hover {
+    background-color: #c82333;
+}
+
+/* Style untuk tombol Copy to Excel */
+.copy-excel-btn {
+    background-color: #217346; /* Warna Hijau Excel */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.copy-excel-btn:hover {
+    background-color: #155b34; /* Hijau lebih gelap saat hover */
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.copy-excel-btn:active {
+    transform: translateY(0);
+}
+
+/* Pastikan container tombol rapi */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
